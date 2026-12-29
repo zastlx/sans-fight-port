@@ -1,0 +1,12 @@
+audio/
+masks/
+sprites/
+sounds/
+fonts/
+data/
+code/
+
+src/fight/
+dist/
+
+node_modules/

@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: #000; color: #9a9a9a; overflow: hidden; }
+main { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#game {
+  aspect-ratio: 4 / 3;
+  width: min(100vw, calc((100vh - 2.5rem) * 4 / 3));
+  image-rendering: pixelated;
+}
+#hud { box-sizing: border-box; height: 2.5rem; margin: 0; padding: .5rem 1rem; font: 1rem/1.5rem monospace; white-space: pre; }
+#hud img { height: 1.5rem; vertical-align: top; image-rendering: pixelated; }
