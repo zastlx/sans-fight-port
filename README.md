@@ -1,4 +1,5 @@
 # Sans fight
+made entirely by opus 5.6 and tears 
 
 Open `dist/index.html` in a browser. No server is needed; keep the four files in `dist/` together.
 
